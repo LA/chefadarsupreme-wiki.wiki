@@ -1,0 +1,14 @@
+* The download links for Chef Adar can be found in the #download-links channel of discord
+
+* **For Windows**:
+1. Click the Mega Link and download to your computer
+2. Once downloaded, open the installer and allow the bot to install
+3. Open the shortcut for Adar and enter your license key. If entered correctly the bot should open.
+4. To update, go to the control panel and uninstall the current version
+5. Go back to the #download-links channel and repeat the download process
+
+* **For Mac**:
+1. Click the Mega Link and download
+2. Install/Open the bot and enter your license key
+3. If entered correctly the bot should open
+4. To update, uninstall the current version and install the new version
