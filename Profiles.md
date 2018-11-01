@@ -16,7 +16,7 @@
 13. Card Month/Card Year - Select your card's expiration month and expiration year from here
 14. CVV - Enter your CVV code here. Number of digits varies by card company.
 15. Profile Name - Enter the name of the profile you would like here. It can be anything.  
-* Once you are done entering all the info for your profile, go to the bottom of the screen and click create
+* Once you are done entering all the info for your profile, go to the bottom of the screen and click create. Then click save to ensure it is saved to your device.
 * If you would like to edit your profile once created, select from the profile selector near the bottom right of the screen and load the profile
 * Make your edits to the profile, then click save on the bottom of the screen
 * If you would like to delete a profile, select your profile and click delete at the bottom of the screen
