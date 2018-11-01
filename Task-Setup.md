@@ -8,7 +8,7 @@
 5. Optional Timer: If you would like to schedule your tasks to start at a specific time, fill this field out. If you will be at the bot at drop time to start tasks then you do not need to do this. Each field (HH, MM, and SS) are 2 digits long. It is in 24 hour format. (Ex. 11 05 20, would be 11:05:20 AM)
 6. Refresh Delay: Enter the delay you want the task to refresh at. This is in milliseconds. For example, if you put 1000, the task would refresh every second. The recommended refresh delay is: 300
 7. Checkout Delay: Enter the delay you want the task to wait before it checks out. This is in milliseconds. For example, if you put 1000, the task would wait one second before submitting order. The recommended checkout delay is: 0
-8. Parse Method: Refer to the Parse Method Page for information on each method and when you should use each. 
+8. Parse Method: Refer to the Parse Method/Variant Page for information on each method and when you should use each. 
 9. Captcha Bypass: For all your tasks or almost all of your tasks, you want to have captcha bypass selected. As of now, it is not patched, so use it to your advantage.
 10. Mass Update: Select this if you want the task to be affected by a mass update (explained later in this page). If you want the task to keep running the way you set it up, then don't select it.
 11. Use Proxy From List: Select this if you want the task to use monitor proxies from the list. If you don't select this, it will refresh using the specific proxy if you entered one or on your Local IP.
