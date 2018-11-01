@@ -6,6 +6,7 @@
 - Ex #2 (No Plus): madonna,tee,-beanie
 - Ex #3 (With Space): +madonna, +tee, -beanie
 - Any of the combinations above work.
+- Variants are entered in this section, refer to the Parse Method/Variants Page to learn how to do this
 3. Color: Enter the style or color for your item here. A "+" is **not** needed. (Ex. black)
 4. Size: Enter the size of your item here. A "+" is **not** needed. (Ex. small)
 * Note: If you want random color or size, put "any" in the color and/or size field. (Ex. any)
