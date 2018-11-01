@@ -6,7 +6,7 @@
 3. Phone - Enter your phone number here with no dashes or spaces between. Number of digits varies by country (Ex. US Phone Number: 2222222222)
 4. Address Line 1 - Enter your valid street address here (Ex. 232 Main St)
 5. Address Line 2 - Enter your valid address line 2 if applicable. This includes apartment, suite, floor, etc (Ex. Apt 102)
-6. Address Line 3 - Not applicable to the US, but for other countries like Japan enter your valid address line 3
+6. Address Line 3 - Not applicable to the US, but for other countries like EU enter your valid address line 3 if you have one
 7. City - Enter your valid city here (Ex. Chicago)
 8. Zip Code - Enter your valid zip code here. Number of digits varies by country. (Ex. US Zip Code - 22222)
 9. State - If applicable, choose your state here (Ex. Illinois)
