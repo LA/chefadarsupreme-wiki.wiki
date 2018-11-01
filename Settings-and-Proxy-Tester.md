@@ -9,7 +9,7 @@ EX: IP:Port:User:Pass OR IP:Port
 - If your proxy has a user and pass, it is user pass! Don't just skip the user pass thinking it is IP Auth.
 * Click the Save Settings button to save these settings
 * Restart Mobile Monitor: Click this if you would like to restart your mobile monitor if you changed the delay while it was running or for whatever reason
-* Logout & Deactivate: Click this **only** if you need to activate the bot on another device. If you plan on using it again on the same device, just click the quit button.
+* Logout & Deactivate: Click this **only** if you would like to change to a different key. If you plan on using a separate device, pressing Quit should deactivate you.
 
 * **Proxy Tester:**
 1. Enter your proxies in the format shown above
