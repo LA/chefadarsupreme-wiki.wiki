@@ -1,1 +1,1 @@
-> If you have any more questions. Feel free to PM me anytime on Discord: adar#0001
+> If you have any more questions. Feel free to PM me anytime on Discord ~ adar#0001
